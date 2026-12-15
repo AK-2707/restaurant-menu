@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spice & Flame Bistro - Menu & Portal</title>
+    <!-- External CSS Link -->
+    <link rel="stylesheet" href="styles.css">
+    
+    
+    <style>
+        .highlight-banner {
+            background-color: #fff3cd;
+            color: #856404;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+            border-bottom: 1px solid #ffeeba;
+        }
+    </style>
+</head>
+<body>
+
+
+    <header>
+        <h1>Spice & Flame Bistro</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#contact">Contact & Reserve</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="highlight-banner">
+        Special Offer: 15% Off on All Weekend Family Platters!
+    </div>
+
+
+    <main>
+        <!-- Section 1: About -->
+        <section id="about">
+            <h2>Welcome to Authentic Taste</h2>
+            <p>At Spice & Flame Bistro, we serve fresh, homemade meals crafted with locally sourced ingredients and traditional spices. Whether you are craving a quick lunch or a cozy family dinner, our kitchen is ready to serve you.</p>
+        </section>
+
+    
+        <section id="menu">
+            <h2>Featured Menu</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>Grilled Chicken Steak</h3>
+                    <p>Tender chicken breast served with herb butter, mashed potatoes, and steamed vegetables.</p>
+                    <span class="price">Rs. 1,450</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Classic Alfredo Pasta</h3>
+                    <p>Fettuccine tossed in a rich, creamy parmesan sauce with garlic bread on the side.</p>
+                    <span class="price">Rs. 1,100</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Loaded Beef Burger</h3>
+                    <p>Juicy grilled beef patty topped with cheddar cheese, caramelized onions, and smoky sauce.</p>
+                    <span class="price">Rs. 950</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Molten Lava Cake</h3>
+                    <p>Warm chocolate cake with a gooey center, served with a scoop of vanilla ice cream.</p>
+                    <span class="price">Rs. 650</span>
+                </div>
+            </div>
+        </section>
+
+    
+        <section id="contact">
+            <h2>Contact Us & Table Reservation</h2>
+            <!-- Inline CSS example on paragraph (Requirement) -->
+            <p style="margin-bottom: 15px; color: #555;">Have a question or want to book a table? Fill out the form below.</p>
+            
+            <form id="contactForm">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" placeholder="Enter your name">
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" placeholder="Enter your email">
+
+                <label for="message">Message / Reservation Details:</label>
+                <textarea id="message" rows="4" placeholder="Date, time, or your message..."></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+            <p id="formFeedback"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Open Daily: 12:00 PM - 11:30 PM | Location: Main Boulevard, Block 4, Karachi</p>
+        <p>&copy; 2026 Spice & Flame Bistro. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

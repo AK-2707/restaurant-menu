@@ -1,0 +1,13 @@
+
+
+1. Brand Identity Prompt:
+"Create a welcoming brand name, tagline, and a short 2-sentence 'About Us' introduction for a casual local restaurant serving grilled steaks, pasta, burgers, and desserts."
+
+2. Section Headings & Body Content Prompt:
+"Write clear, engaging section headings for a restaurant website including an About section, Featured Menu section, and a Table Reservation & Contact section."
+
+3. Product/Service Descriptions Prompt:
+"Write short, appetizing 1-sentence menu descriptions with realistic Pakistani Rupee (Rs.) pricing for four restaurant dishes: Grilled Chicken Steak, Classic Alfredo Pasta, Loaded Beef Burger, and Molten Lava Cake."
+
+4. Contact Information & Footer Details Prompt:
+"Generate realistic daily opening hours, a sample street address in Karachi, and a standard copyright footer line for Spice & Flame Bistro."
